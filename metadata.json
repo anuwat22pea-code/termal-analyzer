@@ -1,0 +1,6 @@
+{
+  "name": "ระบบวิเคราะห์จุดร้อนระบบไฟฟ้า",
+  "description": "เว็บแอปพลิเคชันวิเคราะห์ภาพถ่ายความร้อน (Thermal Image) และจุดร้อนบนระบบไฟฟ้า เพื่อประเมินความเสี่ยงและแนวทางแก้ไขทางวิศวกรรม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
